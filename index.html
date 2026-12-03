@@ -74,11 +74,10 @@ footer{padding:24px;text-align:center;font-size:10px;letter-spacing:.2em}
 <div class="row" style="align-items:center"><h2 style="font-size:30px">SUA SACOLA</h2><button type="button" id="closeSheet" style="background:none;border:0;font:700 26px Poppins;cursor:pointer;color:var(--ink)" aria-label="Fechar">×</button></div>
 <div id="items" style="margin-top:8px"></div>
 <div class="tot"><span>TOTAL</span><span id="total"></span></div>
-<p style="font-size:12px;opacity:.7;margin-top:4px">Frete grátis em Fortaleza. Entrega em até 2h.</p>
+<p style="font-size:12px;opacity:.7;margin-top:4px">Frete grátis em Fortaleza. Entrega em até 2h.</p><p style="font-size:12px;margin-top:14px">Se quiser, já deixa o endereço e o pagamento. Se preferir, a gente acerta tudo no WhatsApp.</p>
 <form class="f" id="form" novalidate>
-<label for="nome">Seu nome</label><input id="nome" autocomplete="name" required>
-<label for="end">Endereço (rua e número)</label><input id="end" autocomplete="street-address" required>
-<label for="bairro">Bairro</label><input id="bairro" required>
+<label for="end">Endereço (rua e número)</label><input id="end" autocomplete="street-address">
+<label for="bairro">Bairro</label><input id="bairro">
 <label for="comp">Complemento / referência</label><input id="comp" placeholder="Apto, bloco, ponto de referência">
 <label>Forma de pagamento</label>
 <div class="pay"><label><input type="radio" name="pag" value="Pix"><span>PIX</span></label><label><input type="radio" name="pag" value="Cartão de crédito"><span>CARTÃO DE CRÉDITO</span></label></div>
@@ -124,22 +123,21 @@ document.getElementById('items').addEventListener('click',function(e){var b=e.ta
 document.getElementById('openSheet').onclick=function(){document.getElementById('sheet').classList.add('open')};
 document.getElementById('closeSheet').onclick=function(){document.getElementById('sheet').classList.remove('open')};
 document.getElementById('sheet').addEventListener('click',function(e){if(e.target.id==='sheet')e.target.classList.remove('open')});
-var F=['nome','end','bairro','comp'];
+var F=['end','bairro','comp'];
 F.forEach(function(f){document.getElementById(f).addEventListener('input',function(){this.classList.remove('bad')})});
 document.querySelectorAll('input[name=pag]').forEach(function(r){r.addEventListener('change',function(){document.getElementById('formHint').textContent=''})});
 try{F.forEach(function(f){var v=localStorage.getItem('break_'+f);if(v)document.getElementById(f).value=v})}catch(e){}
 document.getElementById('form').addEventListener('submit',function(e){
-  e.preventDefault();var bad=[];
-  ['nome','end','bairro'].forEach(function(f){var el=document.getElementById(f),ok=el.value.trim();el.classList.toggle('bad',!ok);if(!ok)bad.push(f)});
-  var pag=document.querySelector('input[name=pag]:checked');
-  if(bad.length||!pag){document.getElementById('formHint').textContent=bad.length?'Preencha nome, endereço e bairro.':'Escolha a forma de pagamento.';return}
-  document.getElementById('formHint').textContent='';
+  e.preventDefault();var pag=document.querySelector('input[name=pag]:checked');
   try{F.forEach(function(f){localStorage.setItem('break_'+f,document.getElementById(f).value)})}catch(e){}
   var v=function(f){return document.getElementById(f).value.trim()},tot=0,L=['Oi! Cheguei pelo site da BREAK e quero fazer um pedido:',''];
   bag.forEach(function(x){tot+=x.q*x.preco;L.push('- '+x.q+'x '+x.nome+' ('+x.det+') · '+brl(x.q*x.preco))});
-  L.push('','Total: '+brl(tot),'','Nome: '+v('nome'),'Endereço: '+v('end')+' - '+v('bairro'));
+  L.push('','Total: '+brl(tot));
+  var en=[v('end'),v('bairro')].filter(Boolean).join(' - ');
+  if(en||v('comp')||pag)L.push('');
+  if(en)L.push('Endereço: '+en);
   if(v('comp'))L.push('Complemento: '+v('comp'));
-  L.push('Pagamento: '+pag.value);
+  if(pag)L.push('Pagamento: '+pag.value);
   window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n')),'_blank');
 });
 render();

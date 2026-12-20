@@ -1,16 +1,18 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BREAK CO. — Catálogo</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BREAK CO. — Catálogo</title><meta name="description" content="Camiseta de algodão Pima feita pro calor de Fortaleza. 5 cores, do P ao XXGG, R$ 110, frete grátis e entrega em até 2h."><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--cr:#F3EEE3;--ol:#5C693B;--tc:#B8613E;--tcl:#DC9E80;--bk:#111110;--ink:#1E1E1C}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Poppins,sans-serif;background:var(--cr);color:var(--ink);max-width:560px;margin:0 auto}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Poppins,sans-serif;background:var(--cr);color:var(--ink);max-width:560px;margin:0 auto;padding-bottom:80px}
 .k{font-size:11px;letter-spacing:.25em;font-weight:500;text-transform:uppercase}
-h1{font-size:64px;line-height:.95;font-weight:700;letter-spacing:-2px}h2{font-size:40px;line-height:1;font-weight:700;letter-spacing:-1px}
+h1{font-size:64px;line-height:.95;font-weight:700;letter-spacing:-2px}h2{font-size:40px;line-height:1;font-weight:700;letter-spacing:-1px}h3{font-size:13px;letter-spacing:.08em;color:var(--ol);margin:18px 0 6px}
 section{padding:40px 24px}p{font-size:14px;line-height:1.5}
 .gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px}
 .gal img{flex:0 0 78%;width:78%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;scroll-snap-align:start;background:#fff}
 .btn{display:block;text-align:center;background:#25D366;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.08em;padding:16px;border-radius:40px;font-size:14px;margin-top:18px}
-.btn.alt{background:var(--cr);color:var(--ol)}
-.sizes{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.sizes button{font:inherit;color:inherit;background:transparent;border:1.5px solid currentColor;border-radius:8px;min-width:48px;padding:10px 8px;font-size:13px;font-weight:700;cursor:pointer;opacity:.8}
+.btn.alt{background:var(--cr);color:var(--ol)}.btn.ghost{background:transparent;border:1.5px solid currentColor;color:inherit}
+.sizes{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 6px}.sizes button{font:inherit;color:inherit;background:transparent;border:1.5px solid currentColor;border-radius:8px;min-width:48px;padding:10px 8px;font-size:13px;font-weight:700;cursor:pointer;opacity:.8}
 .sizes button.on{background:var(--tc);border-color:var(--tc);color:#fff;opacity:1}.sizes.err{animation:sh .35s}@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.sizes button.out{opacity:.4;text-decoration:line-through;border-style:dashed}.sizes button.out.on{background:transparent;color:inherit;border-color:var(--tc);opacity:1}
+.ml{display:inline-block;font-size:12px;font-weight:700;color:var(--tc);margin:2px 0 12px}.dark .ml,.cafe-bg .ml{color:var(--tcl)}
 button.btn{width:100%;border:0;font-family:inherit;cursor:pointer}.hint{font-size:12px;color:var(--tc);font-weight:700;min-height:16px;margin-top:6px}
 #bar{position:fixed;left:50%;bottom:12px;transform:translate(-50%,140%);width:calc(100% - 24px);max-width:536px;background:var(--bk);color:var(--cr);border-radius:40px;padding:10px 10px 10px 22px;display:flex;align-items:center;justify-content:space-between;gap:10px;transition:transform .3s;z-index:20;box-shadow:0 8px 30px rgba(0,0,0,.25)}
 #bar.show{transform:translate(-50%,0)}#bar b{font-size:13px;letter-spacing:.05em}#bar button{background:#25D366;color:#fff;border:0;border-radius:30px;padding:12px 18px;font:700 13px Poppins,sans-serif;letter-spacing:.06em;cursor:pointer}
@@ -19,79 +21,135 @@ button.btn{width:100%;border:0;font-family:inherit;cursor:pointer}.hint{font-siz
 .it{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #d9d2c2;padding:12px 0;font-size:13px}.it small{display:block;opacity:.65;font-size:11px}
 .qty{display:flex;align-items:center;gap:8px}.qty button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;font:700 15px Poppins;cursor:pointer;color:var(--ink)}
 .f label{display:block;font-size:11px;letter-spacing:.15em;font-weight:700;text-transform:uppercase;margin:16px 0 6px;color:var(--ol)}
-.f input{width:100%;padding:13px 14px;border:1.5px solid #cfc7b5;border-radius:10px;font:14px Poppins,sans-serif;background:#fff}.f input:focus{outline:none;border-color:var(--ol)}.f input.bad{border-color:var(--tc)}
-.pay{display:flex;gap:8px}.pay label{flex:1;margin:0;text-align:center;border:1.5px solid #cfc7b5;border-radius:10px;padding:13px 6px;background:#fff;cursor:pointer;font-size:12px;letter-spacing:.06em;color:var(--ink)}.pay input{display:none}.pay input:checked+span{color:var(--tc)}.pay label:has(input:checked){border-color:var(--tc)}
+.f input{width:100%;padding:13px 14px;border:1.5px solid #cfc7b5;border-radius:10px;font:14px Poppins,sans-serif;background:#fff}.f input:focus{outline:none;border-color:var(--ol)}
+.two{display:flex;gap:10px}.two>div{flex:1}.two>div.s{flex:0 0 32%}
+.pay{display:flex;gap:8px}.pay label{flex:1;margin:0;text-align:center;border:1.5px solid #cfc7b5;border-radius:10px;padding:13px 6px;background:#fff;cursor:pointer;font-size:12px;letter-spacing:.06em;color:var(--ink);text-transform:none;font-weight:700}.pay input{display:none}.pay label:has(input:checked){border-color:var(--tc);color:var(--tc)}
 .tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin-top:16px}
 #toast{position:fixed;top:16px;left:50%;transform:translate(-50%,-150%);background:var(--ol);color:var(--cr);padding:10px 18px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.08em;transition:transform .3s;z-index:40;white-space:nowrap}#toast.show{transform:translate(-50%,0)}
-body{padding-bottom:80px}
-.sizes button.out{opacity:.4;text-decoration:line-through;border-style:dashed}.sizes button.out.on{background:transparent;color:inherit;border-color:var(--tc);opacity:1}
-.top{background:var(--bk);color:var(--cr);text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;padding:10px 12px}.fg{font-size:12px;font-weight:700;color:var(--tc);margin:-2px 0 4px}.dark .fg{color:var(--tcl)}
-.sh{font-size:12px;color:var(--tc);font-weight:700;margin:-6px 0 8px}.sh:empty{display:none}[data-nota]{margin:0 0 4px;color:var(--tcl)}#kit-essencial [data-nota]{color:var(--tc)}
+.top{background:var(--bk);color:var(--cr);text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;padding:10px 12px}
+.fg{font-size:12px;font-weight:700;color:var(--tc);margin:-2px 0 4px}
+.sh{font-size:12px;color:var(--tc);font-weight:700;margin:4px 0 8px}.sh:empty{display:none}.cafe-bg .sh{color:var(--tcl)}
 .price{font-size:34px;font-weight:700}.old{text-decoration:line-through;opacity:.55;font-size:16px;margin-right:8px}
 .tag{display:inline-block;background:var(--tc);color:var(--cr);font-weight:700;font-size:12px;letter-spacing:.15em;padding:6px 14px;border-radius:20px;margin-bottom:12px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.grid b{display:block;color:var(--ol);border-top:2px solid var(--ol);padding-top:10px;font-size:14px;letter-spacing:.05em}.grid small{font-size:12px}
-.dark{background:var(--bk);color:var(--cr)}.green{background:var(--ol);color:var(--cr)}
+.dark{background:var(--bk);color:var(--cr)}.green{background:var(--ol);color:var(--cr)}.cafe-bg{background:#2E1E1A;color:var(--cr)}
 footer{padding:24px;text-align:center;font-size:10px;letter-spacing:.2em}
 .row{display:flex;justify-content:space-between;align-items:end;gap:12px}
-</style></head><body><div class="top">FRETE GRÁTIS EM FORTALEZA · ENTREGA EM ATÉ 2H</div><section class="green" style="padding-top:40px"><span class="k">Catálogo 2026</span><h1 style="margin:14px 0">BREAK<br>CO.</h1><p class="k" style="letter-spacing:.12em">Camiseta de algodão pima<br><span style="color:var(--tcl)">feita pro calor de Fortaleza</span></p>
-<p style="margin-top:20px">5 cores · do P ao XXGG · R$ 110 · frete grátis · <a href="#medidas" style="color:var(--tcl)">ver medidas</a></p><div style="display:flex;gap:14px;margin-top:14px"><a href="#preto" style="text-decoration:none;color:var(--cr);text-align:center;font-size:10px;letter-spacing:.08em"><span style="display:block;width:38px;height:38px;border-radius:50%;background:#1E1E1C;border:2px solid var(--cr);margin:0 auto 6px"></span>PRETO</a><a href="#branco" style="text-decoration:none;color:var(--cr);text-align:center;font-size:10px;letter-spacing:.08em"><span style="display:block;width:38px;height:38px;border-radius:50%;background:#FFFFFF;border:2px solid var(--cr);margin:0 auto 6px"></span>BRANCO</a><a href="#marinho" style="text-decoration:none;color:var(--cr);text-align:center;font-size:10px;letter-spacing:.08em"><span style="display:block;width:38px;height:38px;border-radius:50%;background:#26334D;border:2px solid var(--cr);margin:0 auto 6px"></span>MARINHO</a><a href="#cafe" style="text-decoration:none;color:var(--cr);text-align:center;font-size:10px;letter-spacing:.08em"><span style="display:block;width:38px;height:38px;border-radius:50%;background:#4A2F2A;border:2px solid var(--cr);margin:0 auto 6px"></span>CAFÉ<br><b style="color:var(--tcl);font-size:9px">NOVA</b></a><a href="#bordo" style="text-decoration:none;color:var(--cr);text-align:center;font-size:10px;letter-spacing:.08em"><span style="display:block;width:38px;height:38px;border-radius:50%;background:#7A1E33;border:2px solid var(--cr);margin:0 auto 6px"></span>BORDÔ<br><b style="color:var(--tcl);font-size:9px">NOVA</b></a></div><a class="btn" href="#preto" style="margin-top:26px">ESCOLHER MINHA CAMISETA</a><a href="#kit" class="btn" style="background:var(--bk);margin-top:10px">KITS · 3 CAMISETAS A PARTIR DE R$ 279</a><a href="#vale" style="display:block;text-align:center;color:var(--cr);font-size:12px;font-weight:700;letter-spacing:.08em;margin-top:14px">PRESENTE DE NATAL? DÁ O VALE →</a></section>
-<section style="background:#2E1E1A;color:var(--cr)" id="cores-novas"><span class="tag" style="background:var(--tcl);color:#2E1E1A">LANÇAMENTO</span><h2 style="font-size:52px;margin-top:6px">DO CAFÉ<br><span style="color:var(--tcl)">AO VINHO.</span></h2>
+.cmp{display:flex;gap:6px;margin:16px 0 4px}.cmp button{flex:1;background:none;border:0;padding:0;cursor:pointer;font:700 9px Poppins,sans-serif;letter-spacing:.08em;color:var(--ink);text-align:center}
+.cmp img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff;border:2px solid transparent;margin-bottom:5px}.cmp button.on img{border-color:var(--tc)}.cmp button.on{color:var(--tc)}
+.dots{display:flex;gap:10px;margin:14px 0 4px}.dots button{width:34px;height:34px;border-radius:50%;border:2px solid #cfc7b5;cursor:pointer;padding:0}.dots button.on{outline:2px solid var(--tc);outline-offset:3px}
+.box{background:#fff;border-radius:12px;padding:16px;margin-top:16px}.box p,.box li{font-size:13px}.box ul{padding-left:18px;margin-top:6px}
+details{border-top:1px solid #d9d2c2;padding:12px 0}details:last-of-type{border-bottom:1px solid #d9d2c2}summary{font-size:12px;font-weight:700;letter-spacing:.1em;cursor:pointer;list-style:none;display:flex;justify-content:space-between}summary::after{content:'+'}details[open] summary::after{content:'−'}details p,details li{font-size:13px;margin-top:8px}details ul{padding-left:18px}
+.cep{display:flex;gap:8px;margin-top:8px}.cep input{flex:1;padding:12px 14px;border:1.5px solid #cfc7b5;border-radius:10px;font:14px Poppins,sans-serif;background:#fff;min-width:0}.cep button{border:0;border-radius:10px;background:var(--ol);color:var(--cr);font:700 12px Poppins,sans-serif;letter-spacing:.06em;padding:0 14px;cursor:pointer}
+.cepr{font-size:12px;font-weight:700;margin-top:8px;min-height:0}.cepr.ok{color:var(--ol)}.cepr.no{color:var(--tc)}
+.comp{font-size:12px;margin:10px 0 0;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.08);border:1px dashed currentColor}.comp:empty{display:none}
+.ac{display:none;align-items:flex-start;gap:8px;font-size:12px;font-weight:700;margin-top:10px;cursor:pointer}.ac.show{display:flex}.ac input{margin-top:3px;width:16px;height:16px;accent-color:var(--tc)}
+.dep{background:#fff;border-radius:12px;padding:16px;margin-top:12px}.dep p{font-size:13px}.dep small{display:block;margin-top:8px;font-size:11px;opacity:.7;letter-spacing:.06em}
+</style></head><body><div class="top">FRETE GRÁTIS EM FORTALEZA · ENTREGA EM ATÉ 2H · SEG A SÁB</div>
+<section class="green" style="padding-top:40px"><span class="k">Catálogo 2026</span><h1 style="margin:14px 0">BREAK<br>CO.</h1><p class="k" style="letter-spacing:.12em">Camiseta de algodão pima<br><span style="color:var(--tcl)">feita pro calor de Fortaleza</span></p>
+<p style="margin-top:20px">5 cores · do P ao XXGG · R$ 110 · frete grátis</p>
+<div style="display:flex;gap:14px;margin-top:14px" id="heroDots"></div>
+<a class="btn" href="#camiseta" style="margin-top:26px">ESCOLHER MINHA CAMISETA</a><a href="#kit" class="btn" style="background:var(--bk);margin-top:10px">KITS · 3 CAMISETAS A PARTIR DE R$ 279</a>
+<p style="text-align:center;margin-top:16px;font-size:12px;font-weight:700;letter-spacing:.04em"><a href="#medidas" style="color:var(--cr)">Não sabe seu tamanho? Ver medidas</a> · <a href="#entrega" style="color:var(--cr)">Consultar entrega</a></p></section>
+
+<section id="camiseta"><span class="k" style="color:var(--tc)">Camiseta pima · 5 cores</span><h2 style="margin-top:8px">Escolha<br>a sua cor.</h2>
+<p style="margin-top:8px">Mesma camiseta, mesmo caimento. Toque numa cor pra ver as fotos e os tamanhos.</p>
+<div class="cmp" id="cmp"></div>
+<div class="gal" id="gal" style="margin-top:18px"></div>
+<div style="margin-top:22px"><span class="tag" id="pTag" style="display:none">NOVA COR</span><h2 id="pNome"></h2><p id="pDesc"></p>
+<div class="dots" id="dots"></div>
+<div class="sizes" data-c="avulsa"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div>
+<p class="sh" id="pSh"></p>
+<a class="ml" href="#medidas">Não sabe seu tamanho? Ver medidas</a>
+<div class="price">R$ 110</div><p class="fg">Frete grátis em Fortaleza · entrega em até 2h</p>
+<p style="font-size:12px;opacity:.75;margin-top:2px">95% algodão Pima, 5% elastano · 210 g/m²</p>
+<button type="button" class="btn add" data-add="avulsa" id="addAvulsa">ADICIONAR À SACOLA</button>
+<div class="box" style="margin-top:14px"><b style="font-size:12px;letter-spacing:.1em;color:var(--ol)">CONSULTAR ENTREGA NO MEU CEP</b>
+<div class="cep"><input inputmode="numeric" maxlength="9" placeholder="00000-000" data-cep aria-label="CEP"><button type="button" data-cepbtn>CONSULTAR</button></div><p class="cepr" data-cepr></p></div>
+<div style="margin-top:14px">
+<details><summary>COMPOSIÇÃO E TECIDO</summary><p>95% algodão Pima, 5% elastano. Malha de 210 g/m². Gola lisa do mesmo tecido, sem ribana. Modelagem própria, cortada e costurada em Fortaleza.</p></details>
+<details><summary>CUIDADOS</summary><ul><li>Lavar na máquina até 40 °C</li><li>Não usar alvejante</li><li>Não usar secadora</li><li>Secar na vertical, no cabide ou varal</li><li>Passar com ferro até 200 °C</li><li>Não lavar a seco</li></ul></details>
+<details><summary>ENTREGA, TROCA E DEVOLUÇÃO</summary><p>Frete grátis em Fortaleza. De segunda a sábado, das 9h às 19h, entrega em até 2h. Pedido fora desse horário chega até as 12h do dia seguinte.</p><p>Troca de tamanho ou cor em até 30 dias. Desistiu da compra? Devolve em até 7 dias do recebimento e o valor volta pra você. <a href="#entrega" style="color:var(--tc)">Ver regras</a></p></details>
+</div></div></section>
+
+<section class="cafe-bg" id="cores-novas"><span class="tag" style="background:var(--tcl);color:#2E1E1A">LANÇAMENTO</span><h2 style="font-size:52px;margin-top:6px">DO CAFÉ<br><span style="color:var(--tcl)">AO VINHO.</span></h2>
 <p style="margin:10px 0 18px">Duas cores novas na BREAK. Mesmo algodão pima, mesma gola firme.</p>
 <div style="display:flex;gap:10px">
 <a href="#cafe" style="flex:1;text-decoration:none;color:var(--cr)"><img src="img/cafe-01-frente.jpg" alt="Camiseta café" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:#fff"><b style="display:block;font-size:22px;margin-top:8px">CAFÉ</b><small>Pro primeiro gole do dia.</small></a>
 <a href="#bordo" style="flex:1;text-decoration:none;color:var(--cr)"><img src="img/bordo-01-frente.jpg" alt="Camiseta bordô" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:#fff"><b style="display:block;font-size:22px;margin-top:8px">BORDÔ</b><small>O tom do vinho, pro fim de tarde.</small></a></div>
 <a class="btn" style="background:var(--tcl);color:#2E1E1A" href="#cafe">QUERO UMA COR NOVA · R$ 110</a></section>
-<section id="kit" style="background:#2E1E1A;color:var(--cr)"><span class="tag" style="background:var(--tcl);color:#2E1E1A">3 CAMISETAS · R$ 279</span><h2 style="font-size:46px;margin-top:6px">KIT BREAK<br><span style="color:var(--tcl)">THE COLOR</span></h2>
+
+<section id="kit"><span class="tag">3 CAMISETAS · R$ 297</span><h2 style="margin-top:6px">KIT<br><span style="color:var(--ol)">ESSENCIAL</span></h2>
+<p class="k" style="margin:10px 0">Preta + marinho + branca</p><p>As 3 cores que combinam com tudo. O jeito mais fácil de começar na BREAK. Escolha o tamanho de cada uma.</p>
+<img src="img/kit.jpg" alt="Kit Essencial na ecobag da BREAK" style="width:100%;border-radius:14px;margin:16px 0 0"><div style="display:flex;gap:8px;margin:8px 0 16px"><img src="img/preto-01-frente.jpg" alt="Preta" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"><img src="img/marinho-01-frente.jpg" alt="Marinho" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"><img src="img/branco-01-frente.jpg" alt="Branca" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"></div>
+<p class="sh" data-nota="essencial"></p>
+<div data-kitsizes="essencial"></div>
+<a class="ml" href="#medidas">Não sabe seu tamanho? Ver medidas</a>
+<p class="comp" data-comp="essencial"></p><label class="ac" data-ac="essencial"><input type="checkbox"><span></span></label>
+<div class="price" style="margin-top:14px"><span class="old">R$ 330</span>R$ 297</div><p style="color:var(--tc);font-weight:700">À vista ou 3x de R$ 99 · frete grátis</p>
+<button type="button" class="btn add" data-add="essencial">ADICIONAR À SACOLA</button></section>
+
+<section id="kit-color" class="cafe-bg"><span class="tag" style="background:var(--tcl);color:#2E1E1A">3 CAMISETAS · R$ 279</span><h2 style="font-size:46px;margin-top:6px">KIT BREAK<br><span style="color:var(--tcl)">THE COLOR</span></h2>
 <p class="k" style="margin:10px 0">Marinho + café + bordô</p><p>Pra quem já tem o preto e o branco no armário. Cor sem sair do sóbrio. Escolha o tamanho de cada uma.</p>
 <div style="display:flex;gap:8px;margin:16px 0"><img src="img/marinho-01-frente.jpg" alt="Marinho" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"><img src="img/cafe-01-frente.jpg" alt="Café" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"><img src="img/bordo-01-frente.jpg" alt="Bordô" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"></div>
 <p class="sh" data-nota="color"></p>
-<p class="k" style="margin-top:12px;font-size:10px">Marinho</p><div class="sizes" data-c="color-marinho" data-cor="marinho" data-kit="color"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><p class="k" style="margin-top:12px;font-size:10px">Café</p><div class="sizes" data-c="color-cafe" data-cor="cafe" data-kit="color"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><p class="k" style="margin-top:12px;font-size:10px">Bordô</p><div class="sizes" data-c="color-bordo" data-cor="bordo" data-kit="color"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><div class="price" style="margin-top:14px"><span class="old">R$ 330</span>R$ 279</div><p style="color:var(--tcl);font-weight:700">À vista ou 3x de R$ 93 · frete grátis</p>
+<div data-kitsizes="color"></div>
+<a class="ml" href="#medidas">Não sabe seu tamanho? Ver medidas</a>
+<p class="comp" data-comp="color"></p><label class="ac" data-ac="color"><input type="checkbox"><span></span></label>
+<div class="price" style="margin-top:14px"><span class="old">R$ 330</span>R$ 279</div><p style="color:var(--tcl);font-weight:700">À vista ou 3x de R$ 93 · frete grátis</p>
 <button type="button" class="btn add" data-add="color" style="background:var(--tcl);color:#2E1E1A">ADICIONAR À SACOLA</button></section>
-<section id="kit-essencial"><span class="tag">3 CAMISETAS · R$ 297</span><h2 style="margin-top:6px">KIT<br><span style="color:var(--ol)">ESSENCIAL</span></h2>
-<p class="k" style="margin:10px 0">Preta + marinho + branca</p><p>As 3 cores que combinam com tudo. Escolha o tamanho de cada uma.</p>
-<img src="img/kit.jpg" alt="Kit Essencial na ecobag da BREAK" style="width:100%;border-radius:14px;margin:16px 0 0"><div style="display:flex;gap:8px;margin:8px 0 16px"><img src="img/preto-01-frente.jpg" alt="Preta" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"><img src="img/marinho-01-frente.jpg" alt="Marinho" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"><img src="img/branco-01-frente.jpg" alt="Branca" style="width:32%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff"></div>
-<p class="sh" data-nota="essencial"></p>
-<p class="k" style="margin-top:12px;font-size:10px">Preta</p><div class="sizes" data-c="essencial-preto" data-cor="preto" data-kit="essencial"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><p class="k" style="margin-top:12px;font-size:10px">Marinho</p><div class="sizes" data-c="essencial-marinho" data-cor="marinho" data-kit="essencial"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><p class="k" style="margin-top:12px;font-size:10px">Branca</p><div class="sizes" data-c="essencial-branco" data-cor="branco" data-kit="essencial"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><div class="price" style="margin-top:14px"><span class="old">R$ 330</span>R$ 297</div><p style="color:var(--tc);font-weight:700">À vista ou 3x de R$ 99 · frete grátis</p>
-<button type="button" class="btn add" data-add="essencial">ADICIONAR À SACOLA</button></section>
-<section class="green" id="vale"><span class="tag">PRESENTE DE NATAL</span><h2 style="margin-top:6px">NÃO SABE<br><span style="color:var(--tcl)">O TAMANHO?</span></h2>
-<img src="img/ecobag.jpg" alt="Ecobag BREAK CO." loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin:14px 0 6px"><p style="margin:10px 0 4px">Dá o vale. Quem ganha escolhe a cor e o tamanho e troca quando quiser. Se o tamanho estiver esgotado, troca quando voltar, em janeiro.</p><p style="font-size:12px;opacity:.8">Vai na ecobag da BREAK, pronto pra presentear. Frete grátis em Fortaleza, entrega em até 2h.</p>
+
+<section class="green" id="vale"><span class="tag">É PRESENTE?</span><h2 style="margin-top:6px">NÃO SABE<br><span style="color:var(--tcl)">O TAMANHO?</span></h2>
+<img src="img/ecobag.jpg" alt="Ecobag BREAK CO." loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin:14px 0 6px"><p style="margin:10px 0 4px">Dá o vale. Quem ganha escolhe a cor e o tamanho.</p>
+<div class="box" style="background:rgba(255,255,255,.1);color:var(--cr)"><b style="font-size:12px;letter-spacing:.1em">COMO FUNCIONA</b><ul><li><b>Na ecobag:</b> a gente entrega o vale na ecobag da BREAK, pronto pra presentear, no endereço que você escolher.</li><li><b>Digital:</b> a gente manda o vale no WhatsApp, pra você encaminhar. Sem endereço.</li><li><b>Pra resgatar:</b> quem ganhou chama a BREAK no WhatsApp, escolhe cor e tamanho e recebe em casa, com frete grátis em Fortaleza.</li><li><b>Tamanho esgotado?</b> O vale continua valendo. Dá pra trocar por outra cor agora ou esperar a reposição.</li></ul></div>
+<p style="font-size:12px;opacity:.8;margin-top:10px">Você escolhe o formato na sacola.</p>
 <button type="button" class="btn add" data-add="vale1" style="background:var(--cr);color:var(--ol)">VALE 1 CAMISETA · R$ 110</button><button type="button" class="btn add" data-add="vale3" style="background:var(--bk);margin-top:10px">VALE KIT BREAK THE COLOR · R$ 279</button></section>
-<section><span class="k" style="color:var(--tc)">A camiseta</span><h2 style="margin-top:8px">Um básico<br>feito direito.</h2><div class="grid"><div><b>ALGODÃO PIMA</b><small>Fio longo, toque macio, dura mais.</small></div><div><b>FEITA PRO CALOR</b><small>Leve e respirável pro clima daqui.</small></div><div><b>GOLA FIRME</b><small>Não deforma com as lavagens.</small></div><div><b>CAIMENTO RETO</b><small>Sem marcar, sem sobrar.</small></div><div><b>COSTURA REFORÇADA</b><small>Acabamento duplo na barra e manga.</small></div><div><b>MODELAGEM PRÓPRIA</b><small>Desenvolvida e testada do zero.</small></div></div></section>
-<section class="" id="preto"><div class="gal"><img src="img/preto-01-frente.jpg" alt="Camiseta PRETO frente" loading="lazy"><img src="img/preto-02-cabide.jpg" alt="Camiseta PRETO cabide" loading="lazy"><img src="img/preto-03-gola.jpg" alt="Camiseta PRETO gola" loading="lazy"><img src="img/preto-04-manga.jpg" alt="Camiseta PRETO manga" loading="lazy"></div><div style="margin-top:22px"><span class="k" style="color:var(--tc)">Camiseta pima</span><h2>PRETO</h2><p>O coringa. Combina com tudo, do trabalho ao fim de semana.</p>
-<div class="sizes" data-c="preto"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><div class="price">R$ 110</div><p class="fg">Frete grátis em Fortaleza · entrega em até 2h</p>
-<button type="button" class="btn add" data-add="preto">ADICIONAR À SACOLA</button></div></section><section class="dark" id="branco"><div class="gal"><img src="img/branco-01-frente.jpg" alt="Camiseta BRANCO frente" loading="lazy"><img src="img/branco-02-cabide.jpg" alt="Camiseta BRANCO cabide" loading="lazy"><img src="img/branco-03-gola.jpg" alt="Camiseta BRANCO gola" loading="lazy"><img src="img/branco-04-manga.jpg" alt="Camiseta BRANCO manga" loading="lazy"></div><div style="margin-top:22px"><span class="k" style="color:var(--tc)">Camiseta pima</span><h2>BRANCO</h2><p>A peça mais pedida. Tecido sem transparência.</p>
-<div class="sizes" data-c="branco"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><div class="price">R$ 110</div><p class="fg">Frete grátis em Fortaleza · entrega em até 2h</p>
-<button type="button" class="btn add" data-add="branco">ADICIONAR À SACOLA</button></div></section>
-<section class="" id="marinho"><div class="gal"><img src="img/marinho-01-frente.jpg" alt="Camiseta MARINHO frente" loading="lazy"><img src="img/marinho-02-cabide.jpg" alt="Camiseta MARINHO cabide" loading="lazy"><img src="img/marinho-03-gola.jpg" alt="Camiseta MARINHO gola" loading="lazy"><img src="img/marinho-04-manga.jpg" alt="Camiseta MARINHO manga" loading="lazy"></div><div style="margin-top:22px"><span class="k" style="color:var(--tc)">Camiseta pima</span><h2>MARINHO</h2><p>Sóbrio sem ser escuro. Vai bem de dia e de noite.</p>
-<div class="sizes" data-c="marinho"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><div class="price">R$ 110</div><p class="fg">Frete grátis em Fortaleza · entrega em até 2h</p>
-<button type="button" class="btn add" data-add="marinho">ADICIONAR À SACOLA</button></div></section>
-<section class="dark" id="cafe"><div class="gal"><img src="img/cafe-01-frente.jpg" alt="Camiseta CAFÉ frente" loading="lazy"><img src="img/cafe-02-cabide.jpg" alt="Camiseta CAFÉ cabide" loading="lazy"><img src="img/cafe-03-gola.jpg" alt="Camiseta CAFÉ gola" loading="lazy"><img src="img/cafe-04-manga.jpg" alt="Camiseta CAFÉ manga" loading="lazy"></div><div style="margin-top:22px"><span class="tag">NOVA COR</span><br><span class="k" style="color:var(--tc)">Camiseta pima</span><h2>CAFÉ</h2><p>Cor nova. Pro primeiro gole do dia.</p>
-<div class="sizes" data-c="cafe"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><div class="price">R$ 110</div><p class="fg">Frete grátis em Fortaleza · entrega em até 2h</p>
-<button type="button" class="btn add" data-add="cafe">ADICIONAR À SACOLA</button></div></section><section class="" id="bordo"><div class="gal"><img src="img/bordo-01-frente.jpg" alt="Camiseta BORDÔ frente" loading="lazy"><img src="img/bordo-02-cabide.jpg" alt="Camiseta BORDÔ cabide" loading="lazy"><img src="img/bordo-03-gola.jpg" alt="Camiseta BORDÔ gola" loading="lazy"><img src="img/bordo-04-manga.jpg" alt="Camiseta BORDÔ manga" loading="lazy"></div><div style="margin-top:22px"><span class="tag">NOVA COR</span><br><span class="k" style="color:var(--tc)">Camiseta pima</span><h2>BORDÔ</h2><p>Cor nova. O tom do vinho, pro fim de tarde.</p>
-<div class="sizes" data-c="bordo"><button type="button">P</button><button type="button">M</button><button type="button">G</button><button type="button">GG</button><button type="button">XGG</button><button type="button">XXGG</button></div><div class="price">R$ 110</div><p class="fg">Frete grátis em Fortaleza · entrega em até 2h</p>
-<button type="button" class="btn add" data-add="bordo">ADICIONAR À SACOLA</button></div></section>
+
+<section><span class="k" style="color:var(--tc)">A camiseta</span><h2 style="margin-top:8px">Um básico<br>feito direito.</h2><div class="grid"><div><b>ALGODÃO PIMA</b><small>95% Pima e 5% elastano. Fio longo, toque macio.</small></div><div><b>FEITA PRO CALOR</b><small>Leve e respirável pro clima daqui.</small></div><div><b>GOLA FIRME</b><small>Não deforma com as lavagens.</small></div><div><b>CAIMENTO RETO</b><small>Sem marcar, sem sobrar.</small></div><div><b>COSTURA REFORÇADA</b><small>Acabamento duplo na barra e manga.</small></div><div><b>MODELAGEM PRÓPRIA</b><small>Desenvolvida e testada do zero.</small></div></div>
+<div id="depo"></div></section>
+
 <section id="medidas"><span class="k" style="color:var(--tc)">Tabela de medidas</span><h2 style="margin:8px 0 6px">Qual é o<br>seu tamanho?</h2><p style="font-size:12px;opacity:.7">Medidas da peça, em centímetros.</p>
 <div style="overflow-x:auto;margin:16px -8px 0"><table style="width:100%;border-collapse:collapse;font-size:13px;background:#fff;border-radius:12px;overflow:hidden">
 <tr><th style="padding:8px 4px;text-align:center;font-size:9px;letter-spacing:.06em;font-weight:700;color:var(--ol);line-height:1.2">TAM.</th><th style="padding:8px 4px;text-align:center;font-size:9px;letter-spacing:.06em;font-weight:700;color:var(--ol);line-height:1.2">TÓRAX</th><th style="padding:8px 4px;text-align:center;font-size:9px;letter-spacing:.06em;font-weight:700;color:var(--ol);line-height:1.2">COMPRI&shy;MENTO</th><th style="padding:8px 4px;text-align:center;font-size:9px;letter-spacing:.06em;font-weight:700;color:var(--ol);line-height:1.2">ALTURA DA MANGA</th><th style="padding:8px 4px;text-align:center;font-size:9px;letter-spacing:.06em;font-weight:700;color:var(--ol);line-height:1.2">COMPR. DA MANGA</th><th style="padding:8px 4px;text-align:center;font-size:9px;letter-spacing:.06em;font-weight:700;color:var(--ol);line-height:1.2">BARRA</th></tr><tr><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2;font-weight:700">P</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">98</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">67</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">18</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">30</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">100</td></tr><tr><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2;font-weight:700">M</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">100</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">68</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">19</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">31</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">104</td></tr><tr><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2;font-weight:700">G</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">104</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">70</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">20</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">32</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">108</td></tr><tr><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2;font-weight:700">GG</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">110</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">72</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">21</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">34</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">112</td></tr><tr><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2;font-weight:700">XGG</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">116</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">74</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">22</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">36</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">116</td></tr><tr><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2;font-weight:700">XXGG</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">118</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">76</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">23</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">38</td><td style="padding:9px 4px;text-align:center;border-bottom:1px solid #d9d2c2">120</td></tr></table></div>
 <div style="background:#fff;border-radius:12px;padding:16px;margin-top:20px"><b style="font-size:13px;color:var(--ol);letter-spacing:.05em">COMO ACERTAR O TAMANHO</b>
 <p style="font-size:13px;margin-top:6px">Pegue uma camiseta sua que veste bem, estique numa mesa e meça de axila a axila. Multiplique por 2 e compare com o tórax da tabela. Depois meça do ombro até a barra e compare com o comprimento.</p>
 <p style="font-size:13px;margin-top:8px">Ficou entre dois tamanhos? Se você é mais alto, vá no maior. Na dúvida, chama no zap. E se não servir, a gente troca.</p></div></section>
+
+<section class="dark" id="entrega"><span class="k" style="color:var(--tcl)">Entrega, troca e devolução</span><h2 style="margin:10px 0 6px">Do pedido<br>até a porta.</h2>
+<h3 style="color:var(--tcl)">CONSULTAR ENTREGA NO MEU CEP</h3>
+<div class="cep"><input inputmode="numeric" maxlength="9" placeholder="00000-000" data-cep aria-label="CEP"><button type="button" data-cepbtn>CONSULTAR</button></div><p class="cepr" data-cepr style="color:var(--tcl)"></p>
+<h3 style="color:var(--tcl)">ENTREGA</h3>
+<p>Entregamos em toda Fortaleza, com frete grátis. De segunda a sábado, das 9h às 19h, o pedido chega em até 2h. Pedido feito depois das 19h ou no domingo chega até as 12h do próximo dia de entrega. Por enquanto, não entregamos fora de Fortaleza.</p>
+<h3 style="color:var(--tcl)">PAGAMENTO</h3>
+<p>Pix ou cartão de crédito. Antes de cobrar, a gente confirma no WhatsApp o total e a previsão de entrega. E avisa quando o pedido sair.</p>
+<h3 style="color:var(--tcl)">TROCA</h3>
+<p>Não serviu ou quer outra cor? Você tem 30 dias a partir do recebimento pra trocar. É só chamar no WhatsApp que a gente combina a busca e a entrega da nova peça.</p>
+<h3 style="color:var(--tcl)">DEVOLUÇÃO</h3>
+<p>Comprou e desistiu? Você pode devolver em até 7 dias depois de receber e a gente devolve o valor pago, como garante o Código de Defesa do Consumidor (art. 49). Chama no WhatsApp pra combinar.</p>
+<h3 style="color:var(--tcl)">DADOS DA LOJA</h3>
+<p>BREAK CO. · 68.759.876 Lucas Santos Gadelha<br>CNPJ 68.759.876/0001-50<br>Rua General Tertuliano Potiguara, Aldeota, Fortaleza/CE, CEP 60135-280<br>WhatsApp (85) 99622-9088 · @usebreakco</p></section>
+
 <section class="green"><span class="k">Como comprar</span><h2 style="margin:10px 0 18px">Escolheu?<br>Monta a sacola.</h2>
-<p>Toque no tamanho, adicione à sacola e preencha endereço e pagamento. O pedido chega pronto no nosso WhatsApp.</p>
-<p style="margin-top:12px"><b>Pix ou cartão de crédito.</b><br>Entrega em até 2h em Fortaleza, frete grátis.<br>Não serviu? A gente troca.</p>
+<p>Toque no tamanho e adicione à sacola. Na sacola, o CEP preenche o endereço sozinho. O pedido chega pronto no nosso WhatsApp.</p>
+<p style="margin-top:12px"><b>Pix ou cartão de crédito.</b><br>A gente confirma total e previsão antes de cobrar.<br>Não serviu? Troca em até 30 dias.</p>
 <a class="btn alt" href="https://wa.me/5585996229088?text=Oi%21%20Cheguei%20pelo%20site%20da%20BREAK%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">TIRAR DÚVIDA NO WHATSAPP</a><p style="margin-top:12px;text-align:center">(85) 99622-9088 · @usebreakco</p></section>
-<footer>BREAK CO. · FEITO AQUI FOR/CE PARA QUALQUER LUGAR</footer>
+<footer>BREAK CO. · FEITO AQUI FOR/CE PARA QUALQUER LUGAR<br><span style="opacity:.6;letter-spacing:.08em">CNPJ 68.759.876/0001-50</span></footer>
 <div id="toast"></div>
 <div id="bar"><b id="barTxt"></b><button type="button" id="openSheet">FINALIZAR</button></div>
 <div id="sheet"><div class="in">
 <div class="row" style="align-items:center"><h2 style="font-size:30px">SUA SACOLA</h2><button type="button" id="closeSheet" style="background:none;border:0;font:700 26px Poppins;cursor:pointer;color:var(--ink)" aria-label="Fechar">×</button></div>
 <div id="items" style="margin-top:8px"></div>
 <div class="tot"><span>TOTAL</span><span id="total"></span></div>
-<p style="font-size:12px;opacity:.7;margin-top:4px">Frete grátis em Fortaleza. Entrega em até 2h.</p><p style="font-size:12px;margin-top:14px">Se quiser, já deixa o endereço e o pagamento. Se preferir, a gente acerta tudo no WhatsApp.</p>
+<p style="font-size:12px;opacity:.7;margin-top:4px">Frete grátis em Fortaleza. A gente confirma total e previsão no WhatsApp antes de cobrar.</p>
 <form class="f" id="form" novalidate>
-<label for="end">Endereço (rua e número)</label><input id="end" autocomplete="street-address">
+<div id="valeFmt" style="display:none"><label>Como entregar o vale</label>
+<div class="pay"><label><input type="radio" name="vfmt" value="Na ecobag" checked><span>NA ECOBAG</span></label><label><input type="radio" name="vfmt" value="Digital no WhatsApp"><span>DIGITAL NO WHATSAPP</span></label></div></div>
+<div id="addr"><p style="font-size:12px;margin-top:14px">Se quiser, já deixa o endereço. Se preferir, a gente acerta no WhatsApp.</p>
+<label for="cep">CEP</label><input id="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" autocomplete="postal-code"><p class="cepr" id="sheetCep"></p>
+<div class="two"><div><label for="rua">Rua</label><input id="rua" autocomplete="address-line1"></div><div class="s"><label for="num">Número</label><input id="num"></div></div>
 <label for="bairro">Bairro</label><input id="bairro">
-<label for="comp">Complemento / referência</label><input id="comp" placeholder="Apto, bloco, ponto de referência">
+<div class="two"><div><label for="cidade">Cidade</label><input id="cidade"></div><div class="s"><label for="uf">UF</label><input id="uf" maxlength="2"></div></div>
+<label for="comp">Complemento / referência</label><input id="comp" placeholder="Apto, bloco, ponto de referência"></div>
 <label>Forma de pagamento</label>
 <div class="pay"><label><input type="radio" name="pag" value="Pix"><span>PIX</span></label><label><input type="radio" name="pag" value="Cartão de crédito"><span>CARTÃO DE CRÉDITO</span></label></div>
 <p class="hint" id="formHint"></p>
@@ -100,95 +158,179 @@ footer{padding:24px;text-align:center;font-size:10px;letter-spacing:.2em}
 <script>
 (function(){
 var WA='5585996229088';
-var C={preto:'Preto',branco:'Branco',marinho:'Marinho',cafe:'Café',bordo:'Bordô'};
-var bag=[];
 /* ESTOQUE: tamanhos esgotados por cor. Quando repor, é só apagar daqui. */
 var ESG={branco:['P','XGG','XXGG'],bordo:['XGG']};
 var VOLTA='janeiro';
+/* DEPOIMENTOS: só relatos reais, com autorização. Ex.: {t:'Texto do cliente',a:'Nome, bairro'} */
+var DEPO=[];
+var TAMS=['P','M','G','GG','XGG','XXGG'];
+var CORES={
+  preto:{n:'Preto',f:'Preta',hex:'#1E1E1C',d:'O coringa. Combina com tudo, do trabalho ao fim de semana.'},
+  branco:{n:'Branco',f:'Branca',hex:'#FFFFFF',d:'A peça mais pedida. Tecido sem transparência.'},
+  marinho:{n:'Marinho',f:'Marinho',hex:'#26334D',d:'Sóbrio sem ser escuro. Vai bem de dia e de noite.'},
+  cafe:{n:'Café',f:'Café',hex:'#4A2F2A',d:'Cor nova. Pro primeiro gole do dia.',nova:1},
+  bordo:{n:'Bordô',f:'Bordô',hex:'#7A1E33',d:'Cor nova. O tom do vinho, pro fim de tarde.',nova:1}
+};
+var ORD=['preto','branco','marinho','cafe','bordo'];
 /* KITS: troca = cor que entra no lugar quando o tamanho esgota */
 var KITS={
-  color:{nome:'Kit Break the Color',cores:['marinho','cafe','bordo'],preco:279,troca:{bordo:'cafe'}},
-  essencial:{nome:'Kit Essencial',cores:['preto','marinho','branco'],preco:297,troca:{}}
+  essencial:{nome:'Kit Essencial',cores:['preto','marinho','branco'],preco:297,troca:{}},
+  color:{nome:'Kit Break the Color',cores:['marinho','cafe','bordo'],preco:279,troca:{bordo:'cafe'}}
 };
 var VALES={vale1:{det:'1 camiseta',preco:110,pc:1},vale3:{det:'Kit Break the Color',preco:279,pc:3}};
-var CF={preto:'Preta',branco:'Branca',marinho:'Marinho',cafe:'Café',bordo:'Bordô'};
+var bag=[],cor='preto';
+function $(s,r){return (r||document).querySelector(s)}function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
 function esg(c,s){return (ESG[c]||[]).indexOf(s)>-1}
 function lista(a){return a.length>1?a.slice(0,-1).join(', ')+' e '+a[a.length-1]:a[0]}
 function brl(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(',00','')}
-function toast(t){var e=document.getElementById('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('show')},2200)}
-document.querySelectorAll('.sizes').forEach(function(g){
-  var c=g.dataset.cor||g.dataset.c;
-  g.querySelectorAll('button').forEach(function(b){if(esg(c,b.textContent))b.classList.add('out')});
-  if(!g.dataset.kit){var h=document.createElement('p');h.className='sh';g.after(h)}
-});
-Object.keys(KITS).forEach(function(k){
-  var K=KITS[k],n=[],el=document.querySelector('[data-nota="'+k+'"]');if(!el)return;
-  var g={};
+function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('show')},2400)}
+function wa(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function sizesHTML(key,c,kit){return '<div class="sizes" data-c="'+key+'" data-cor="'+c+'"'+(kit?' data-kit="'+kit+'"':'')+'>'+TAMS.map(function(s){return '<button type="button"'+(esg(c,s)?' class="out"':'')+'>'+s+'</button>'}).join('')+'</div>'}
+
+/* ---------- Ficha única ---------- */
+$('#heroDots').innerHTML=ORD.map(function(c){var C=CORES[c];return '<a href="#'+c+'" style="text-decoration:none;color:var(--cr);text-align:center;font-size:10px;letter-spacing:.08em"><span style="display:block;width:38px;height:38px;border-radius:50%;background:'+C.hex+';border:2px solid var(--cr);margin:0 auto 6px"></span>'+C.n.toUpperCase()+(C.nova?'<br><b style="color:var(--tcl);font-size:9px">NOVA</b>':'')+'</a>'}).join('');
+$('#cmp').innerHTML=ORD.map(function(c){return '<button type="button" data-cor="'+c+'"><img src="img/'+c+'-01-frente.jpg" alt="Camiseta '+CORES[c].n+'">'+CORES[c].n.toUpperCase()+'</button>'}).join('');
+$('#dots').innerHTML=ORD.map(function(c){return '<button type="button" data-cor="'+c+'" style="background:'+CORES[c].hex+'" aria-label="'+CORES[c].n+'"></button>'}).join('');
+function setCor(c){
+  if(!CORES[c])return;cor=c;var C=CORES[c];
+  $('#gal').innerHTML=['01-frente','03-gola','04-manga','02-cabide'].map(function(f){return '<img src="img/'+c+'-'+f+'.jpg" alt="Camiseta '+C.n+' '+f.slice(3)+'">'}).join('');
+  $('#gal').scrollLeft=0;
+  $('#pNome').textContent=C.n.toUpperCase();$('#pDesc').textContent=C.d;$('#pTag').style.display=C.nova?'inline-block':'none';
+  $$('#cmp button,#dots button').forEach(function(b){b.classList.toggle('on',b.dataset.cor===c)});
+  var g=$('.sizes[data-c="avulsa"]');g.dataset.cor=c;
+  $$('button',g).forEach(function(b){b.classList.toggle('out',esg(c,b.textContent))});
+  var on=$('.on',g);if(on)pickAvulsa(on);else{$('#pSh').textContent=(ESG[c]||[]).length?'Esgotado no '+lista(ESG[c])+' (volta em '+VOLTA+').':'Todos os tamanhos disponíveis.';$('#addAvulsa').textContent='ADICIONAR À SACOLA'}
+}
+function pickAvulsa(b){var s=b.textContent,out=esg(cor,s);
+  $('#pSh').textContent=out?CORES[cor].n+' '+s+' esgotou. Volta em '+VOLTA+'. A gente te avisa quando chegar.':'';
+  $('#addAvulsa').textContent=out?'ME AVISA QUANDO VOLTAR':'ADICIONAR · '+CORES[cor].n.toUpperCase()+' '+s}
+$$('#cmp button,#dots button').forEach(function(b){b.addEventListener('click',function(){setCor(b.dataset.cor)})});
+function fromUrl(){var h=(location.hash||'').slice(1);if(CORES[h])return h;
+  var m=decodeURIComponent(location.href).match(/#(preto|branco|marinho|cafe|bordo)\b/);if(m)return m[1];
+  var q=decodeURIComponent(location.search).toLowerCase();for(var i=0;i<ORD.length;i++){if(new RegExp('[=#&?]'+ORD[i]+'\\b').test(q))return ORD[i]}return null}
+function goCor(c,scroll){setCor(c);if(scroll)setTimeout(function(){$('#camiseta').scrollIntoView({behavior:'smooth'})},60)}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var c=a.getAttribute('href').slice(1);if(CORES[c]){e.preventDefault();goCor(c,true);try{history.replaceState(null,'','#'+c)}catch(x){}}});
+window.addEventListener('hashchange',function(){var c=fromUrl();if(c)goCor(c,true)});
+var c0=fromUrl();setCor(c0||'preto');if(c0)goCor(c0,true);
+
+/* ---------- Kits ---------- */
+Object.keys(KITS).forEach(function(k){var K=KITS[k];
+  $('[data-kitsizes="'+k+'"]').innerHTML=K.cores.map(function(c){return '<p class="k" style="margin-top:12px;font-size:10px">'+CORES[c].f+'</p>'+sizesHTML(k+'-'+c,c,k)}).join('');
+  var n=[],g={};
   K.cores.forEach(function(c){if(!(ESG[c]||[]).length)return;var t=K.troca[c];
-    if(t){n.push(CF[c]+' esgotou no '+lista(ESG[c])+': nesse tamanho vai '+CF[t].toLowerCase()+' no lugar.');return}
-    var s=lista(ESG[c]);(g[s]=g[s]||[]).push(CF[c].toLowerCase())});
+    if(t){n.push(CORES[c].f+' esgotou no '+lista(ESG[c])+': nesse tamanho vai '+CORES[t].f.toLowerCase()+' no lugar, se você aceitar.');return}
+    var s=lista(ESG[c]);(g[s]=g[s]||[]).push(CORES[c].f.toLowerCase())});
   Object.keys(g).forEach(function(s){var f=lista(g[s]);n.push(f.charAt(0).toUpperCase()+f.slice(1)+(g[s].length>1?' esgotadas':' esgotada')+' no '+s+' (volta em '+VOLTA+').')});
-  if(k==='essencial'&&n.length)n.push('Nesses tamanhos, vá de Kit Break the Color.');
-  el.textContent=n.join(' ');
+  $('[data-nota="'+k+'"]').textContent=n.join(' ');
 });
-document.querySelectorAll('.sizes button').forEach(function(b){b.addEventListener('click',function(){
-  var g=b.parentNode,c=g.dataset.cor||g.dataset.c,s=b.textContent,k=g.dataset.kit,out=esg(c,s);
-  if(out&&k&&!KITS[k].troca[c]){toast(CF[c].toUpperCase()+' '+s+' ESGOTOU · VOLTA EM '+VOLTA.toUpperCase());need(g.dataset.c);return}
-  g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');g.classList.remove('err');
-  if(k)return;
-  g.nextElementSibling.textContent=out?'Esgotou no '+s+'. Volta em '+VOLTA+': entra na lista que a gente te avisa primeiro.':'';
-  var add=b.closest('section').querySelector('.add');if(add)add.textContent=(out?'ENTRAR NA LISTA · TAM. ':'ADICIONAR · TAM. ')+s;
-})});
-function sel(key){var on=document.querySelector('.sizes[data-c="'+key+'"] .on');return on?on.textContent:null}
-function need(key){var e=document.querySelector('.sizes[data-c="'+key+'"]');e.classList.remove('err');void e.offsetWidth;e.classList.add('err')}
-document.querySelectorAll('.add').forEach(function(b){b.addEventListener('click',function(){
+function sel(key){var on=$('.sizes[data-c="'+key+'"] .on');return on?on.textContent:null}
+function need(key){var e=$('.sizes[data-c="'+key+'"]');e.classList.remove('err');void e.offsetWidth;e.classList.add('err')}
+function kitState(k){var K=KITS[k],t={},trocas=[],partes=[],ok=true;
+  K.cores.forEach(function(c){var s=sel(k+'-'+c);t[c]=s;if(!s){ok=false;partes.push(CORES[c].f+' —');return}
+    var tr=K.troca[c];if(esg(c,s)&&tr){trocas.push({c:c,s:s,tr:tr});partes.push(CORES[tr].f+' '+s+' (no lugar da '+CORES[c].f.toLowerCase()+')')}else partes.push(CORES[c].f+' '+s)});
+  return {t:t,trocas:trocas,partes:partes,ok:ok}}
+function updKit(k){var st=kitState(k),any=K_any(k);
+  $('[data-comp="'+k+'"]').textContent=any?'Vai na sacola: '+st.partes.join(' · '):'';
+  var ac=$('[data-ac="'+k+'"]');
+  if(st.trocas.length){var x=st.trocas[0];$('span',ac).textContent='Aceito '+CORES[x.tr].f.toLowerCase()+' no lugar da '+CORES[x.c].f.toLowerCase()+' no '+x.s+'.';ac.classList.add('show')}
+  else{ac.classList.remove('show');$('input',ac).checked=false}}
+function K_any(k){return KITS[k].cores.some(function(c){return !!sel(k+'-'+c)})}
+
+/* ---------- Clique nos tamanhos ---------- */
+document.addEventListener('click',function(e){var b=e.target.closest('.sizes button');if(!b)return;
+  var g=b.parentNode,c=g.dataset.cor,s=b.textContent,k=g.dataset.kit,out=esg(c,s);
+  if(out&&k&&!KITS[k].troca[c]){toast(CORES[c].f.toUpperCase()+' '+s+' ESGOTOU · VOLTA EM '+VOLTA.toUpperCase());need(g.dataset.c);return}
+  $$('button',g).forEach(function(x){x.classList.remove('on')});b.classList.add('on');g.classList.remove('err');
+  if(k)updKit(k);else pickAvulsa(b);
+});
+
+/* ---------- Adicionar ---------- */
+$$('.add').forEach(function(b){b.addEventListener('click',function(){
   var k=b.dataset.add,item;
   if(KITS[k]){
-    var K=KITS[k],t={},miss=[];
-    K.cores.forEach(function(c){t[c]=sel(k+'-'+c);if(!t[c])miss.push(c)});
+    var K=KITS[k],miss=K.cores.filter(function(c){return !sel(k+'-'+c)});
     if(miss.length){miss.forEach(function(c){need(k+'-'+c)});toast('ESCOLHA O TAMANHO DE CADA UMA');return}
-    var det=K.cores.map(function(c){var tr=K.troca[c];return esg(c,t[c])&&tr?CF[tr]+' '+t[c]+' (no lugar da '+CF[c].toLowerCase()+')':CF[c]+' '+t[c]}).join(' · ');
-    item={pc:3,id:k+'|'+det,nome:K.nome,det:det,preco:K.preco};
-  }else if(VALES[k]){
-    var V=VALES[k];item={pc:V.pc,id:k,nome:'Vale-presente',det:V.det,preco:V.preco};
+    var st=kitState(k),ac=$('[data-ac="'+k+'"]');
+    if(st.trocas.length&&!$('input',ac).checked){ac.classList.remove('err');void ac.offsetWidth;ac.style.color='var(--tc)';toast('CONFIRME A TROCA DE COR');return}
+    item={pc:3,id:k+'|'+st.partes.join(' · '),nome:K.nome,det:st.partes.join(' · '),preco:K.preco};
+  }else if(VALES[k]){var V=VALES[k];item={pc:V.pc,id:k,nome:'Vale-presente',det:V.det,preco:V.preco,vale:1};
   }else{
-    var s=sel(k);if(!s){need(k);toast('ESCOLHA O TAMANHO');return}
-    if(esg(k,s)){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Oi! Cheguei pelo site da BREAK. Quero entrar na lista de espera da camiseta '+C[k]+' tamanho '+s+' (volta em '+VOLTA+').'),'_blank');return}
-    item={pc:1,id:k+'|'+s,nome:'Camiseta '+C[k],det:'Tamanho '+s,preco:110};
+    var s=sel('avulsa');if(!s){need('avulsa');toast('ESCOLHA O TAMANHO');return}
+    if(esg(cor,s)){wa('Oi! Cheguei pelo site da BREAK. Me avisa quando a camiseta '+CORES[cor].n+' tamanho '+s+' voltar?');return}
+    item={pc:1,id:cor+'|'+s,nome:'Camiseta '+CORES[cor].n,det:'Tamanho '+s,preco:110};
   }
   var ex=bag.find(function(x){return x.id===item.id});if(ex)ex.q++;else{item.q=1;bag.push(item)}
   render();toast(item.nome.toUpperCase()+' NA SACOLA');
 })});
+
+/* ---------- Entrega / CEP ---------- */
+var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+function agora(){return new Date(new Date().toLocaleString('en-US',{timeZone:'America/Fortaleza'}))}
+function prazo(){var d=agora(),w=d.getDay(),h=d.getHours()+d.getMinutes()/60;
+  if(w>=1&&w<=6&&h>=9&&h<19)return 'Pedindo agora, chega em até 2h.';
+  if(w>=1&&w<=6&&h<9)return 'Pedindo agora, chega até as 12h de hoje.';
+  if(w>=1&&w<=5)return 'Pedindo agora, chega até as 12h de amanhã.';
+  return 'Pedindo agora, chega até as 12h de segunda.'}
+function cepFmt(v){v=v.replace(/\D/g,'').slice(0,8);return v.length>5?v.slice(0,5)+'-'+v.slice(5):v}
+var cepCache={};
+function buscaCep(v){v=v.replace(/\D/g,'');if(v.length!==8)return Promise.reject('inv');if(cepCache[v])return Promise.resolve(cepCache[v]);
+  return fetch('https://viacep.com.br/ws/'+v+'/json/').then(function(r){return r.json()}).then(function(j){if(j.erro)throw 'nf';cepCache[v]=j;return j})}
+function cobre(j){return (j.localidade||'').toLowerCase()==='fortaleza'&&j.uf==='CE'}
+function msgCep(j){return cobre(j)?{ok:1,t:'Entregamos em '+(j.bairro?j.bairro+', ':'')+'Fortaleza, com frete grátis. '+prazo()}:{ok:0,t:'Por enquanto a gente entrega só em Fortaleza ('+j.localidade+'/'+j.uf+'). Chama no WhatsApp que a gente vê com você.'}}
+function showCep(el,v){el.className='cepr';el.textContent='Consultando…';
+  return buscaCep(v).then(function(j){var m=msgCep(j);el.className='cepr '+(m.ok?'ok':'no');el.textContent=m.t;return j},function(e){el.className='cepr no';el.textContent=e==='inv'?'Digite os 8 números do CEP.':'Não achamos esse CEP. Confere os números?';})}
+$$('.cep').forEach(function(w){var i=$('[data-cep]',w),btn=$('[data-cepbtn]',w),r=w.nextElementSibling;
+  i.addEventListener('input',function(){i.value=cepFmt(i.value)});
+  function go(){showCep(r,i.value).then(function(j){if(j){$('#cep').value=cepFmt(i.value);fill(j)}})}
+  btn.addEventListener('click',go);i.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go()}})});
+function fill(j){if(!j)return;[['rua',j.logradouro],['bairro',j.bairro],['cidade',j.localidade],['uf',j.uf]].forEach(function(p){if(p[1])$('#'+p[0]).value=p[1]})}
+$('#cep').addEventListener('input',function(){this.value=cepFmt(this.value);if(this.value.replace(/\D/g,'').length===8)showCep($('#sheetCep'),this.value).then(function(j){if(j){fill(j);$('#num').focus()}})});
+
+/* ---------- Sacola ---------- */
+function soVale(){return bag.length&&bag.every(function(x){return x.vale})}
+function temVale(){return bag.some(function(x){return x.vale})}
+function vfmt(){var r=$('input[name=vfmt]:checked');return r?r.value:'Na ecobag'}
+function updForm(){$('#valeFmt').style.display=temVale()?'block':'none';$('#addr').style.display=(soVale()&&vfmt()==='Digital no WhatsApp')?'none':'block'}
+$$('input[name=vfmt]').forEach(function(r){r.addEventListener('change',updForm)});
 function render(){
   var n=0,tot=0,h='';
   bag.forEach(function(x,i){n+=x.q*(x.pc||1);tot+=x.q*x.preco;h+='<div class="it"><div><b>'+x.nome+'</b><small>'+x.det+' · '+brl(x.preco)+'</small></div><div class="qty"><button type="button" data-i="'+i+'" data-d="-1">−</button><span>'+x.q+'</span><button type="button" data-i="'+i+'" data-d="1">+</button></div></div>'});
-  document.getElementById('items').innerHTML=h||'<p style="padding:14px 0">Sua sacola está vazia.</p>';
-  document.getElementById('total').textContent=brl(tot);
-  document.getElementById('barTxt').textContent=n+(n>1?' PEÇAS':' PEÇA')+' · '+brl(tot);
-  document.getElementById('bar').classList.toggle('show',n>0);
-  if(!n)document.getElementById('sheet').classList.remove('open');
+  $('#items').innerHTML=h||'<p style="padding:14px 0">Sua sacola está vazia.</p>';
+  $('#total').textContent=brl(tot);
+  $('#barTxt').textContent=n+(n>1?' PEÇAS':' PEÇA')+' · '+brl(tot);
+  $('#bar').classList.toggle('show',n>0);
+  if(!n)$('#sheet').classList.remove('open');
+  updForm();
 }
-document.getElementById('items').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var x=bag[+b.dataset.i];x.q+= +b.dataset.d;if(x.q<1)bag.splice(+b.dataset.i,1);render()});
-document.getElementById('openSheet').onclick=function(){document.getElementById('sheet').classList.add('open')};
-document.getElementById('closeSheet').onclick=function(){document.getElementById('sheet').classList.remove('open')};
-document.getElementById('sheet').addEventListener('click',function(e){if(e.target.id==='sheet')e.target.classList.remove('open')});
-var F=['end','bairro','comp'];
-F.forEach(function(f){document.getElementById(f).addEventListener('input',function(){this.classList.remove('bad')})});
-document.querySelectorAll('input[name=pag]').forEach(function(r){r.addEventListener('change',function(){document.getElementById('formHint').textContent=''})});
-try{F.forEach(function(f){var v=localStorage.getItem('break_'+f);if(v)document.getElementById(f).value=v})}catch(e){}
-document.getElementById('form').addEventListener('submit',function(e){
-  e.preventDefault();var pag=document.querySelector('input[name=pag]:checked');
-  try{F.forEach(function(f){localStorage.setItem('break_'+f,document.getElementById(f).value)})}catch(e){}
-  var v=function(f){return document.getElementById(f).value.trim()},tot=0,L=['Oi! Cheguei pelo site da BREAK e quero fazer um pedido:',''];
+$('#items').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var x=bag[+b.dataset.i];x.q+= +b.dataset.d;if(x.q<1)bag.splice(+b.dataset.i,1);render()});
+$('#openSheet').onclick=function(){$('#sheet').classList.add('open')};
+$('#closeSheet').onclick=function(){$('#sheet').classList.remove('open')};
+$('#sheet').addEventListener('click',function(e){if(e.target.id==='sheet')e.target.classList.remove('open')});
+var F=['cep','rua','num','bairro','cidade','uf','comp'];
+$$('input[name=pag]').forEach(function(r){r.addEventListener('change',function(){$('#formHint').textContent=''})});
+try{F.forEach(function(f){var v=localStorage.getItem('break_'+f);if(v)$('#'+f).value=v})}catch(e){}
+$('#form').addEventListener('submit',function(e){
+  e.preventDefault();var pag=$('input[name=pag]:checked');
+  try{F.forEach(function(f){localStorage.setItem('break_'+f,$('#'+f).value)})}catch(x){}
+  var v=function(f){return $('#'+f).value.trim()},tot=0,L=['Oi! Cheguei pelo site da BREAK e quero fazer um pedido:',''];
   bag.forEach(function(x){tot+=x.q*x.preco;L.push('- '+x.q+'x '+x.nome+' ('+x.det+') · '+brl(x.q*x.preco))});
   L.push('','Total: '+brl(tot));
-  var en=[v('end'),v('bairro')].filter(Boolean).join(' - ');
-  if(en||v('comp')||pag)L.push('');
-  if(en)L.push('Endereço: '+en);
-  if(v('comp'))L.push('Complemento: '+v('comp'));
-  if(pag)L.push('Pagamento: '+pag.value);
-  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n')),'_blank');
+  var ext=[];
+  if(temVale())ext.push('Vale: '+vfmt().toLowerCase());
+  if($('#addr').style.display!=='none'){
+    var rua=[v('rua'),v('num')].filter(Boolean).join(', '),cid=[v('cidade'),v('uf')].filter(Boolean).join('/');
+    var en=[rua,v('bairro'),cid].filter(Boolean).join(' - ');
+    if(en)ext.push('Endereço: '+en);if(v('cep'))ext.push('CEP: '+v('cep'));if(v('comp'))ext.push('Complemento: '+v('comp'));
+    if(!soVale()||vfmt()==='Na ecobag')ext.push('Previsão no site: '+prazo().replace('Pedindo agora, ','').replace(/^./,function(c){return c.toUpperCase()}));
+  }
+  if(pag)ext.push('Pagamento: '+pag.value);
+  if(ext.length)L.push('');L=L.concat(ext);
+  L.push('','Me confirma o total e a previsão antes de cobrar?');
+  wa(L.join('\n'));
 });
+
+/* ---------- Depoimentos ---------- */
+if(DEPO.length)$('#depo').innerHTML='<h3 style="margin-top:28px">QUEM JÁ USA</h3>'+DEPO.map(function(d){return '<div class="dep"><p>“'+d.t+'”</p><small>'+d.a.toUpperCase()+'</small></div>'}).join('');
 render();
 })();
 </script>
